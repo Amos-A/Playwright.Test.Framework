@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.features-gen/
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

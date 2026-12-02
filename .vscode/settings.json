@@ -1,0 +1,6 @@
+{
+	"cucumberautocomplete.steps": [
+		"ui/steps/**/*.ts",
+		"api/steps/**/*.ts"
+	]
+}

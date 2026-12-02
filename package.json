@@ -1,0 +1,30 @@
+{
+  "name": "playwright-bdd-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "bdd": "bddgen",
+    "test": "bddgen && playwright test",
+    "test:headed": "bddgen && playwright test --headed",
+    "test:ui": "bddgen && playwright test --ui",
+    "test:debug": "bddgen && playwright test --debug",
+    "test:list": "bddgen && playwright test --list",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report",
+    "demo": "tsx utils/demo-server.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^24.0.0",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^17.2.3",
+    "playwright-bdd": "^9.0.0",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "zod": "^4.4.2"
+  }
+}

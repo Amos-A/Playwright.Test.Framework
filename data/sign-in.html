@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in | Local Demo</title>
+    <style>
+      :root { color-scheme: light; --ink: #171717; --line: #d5d5d5; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #f6f6f6; color: var(--ink); font: 16px/1.5 'Trebuchet MS', sans-serif; }
+      a { color: inherit; }
+      a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #007c91; outline-offset: 4px; }
+      header { background: white; border-bottom: 1px solid var(--line); }
+      .masthead { max-width: 1200px; padding: 18px 24px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+      .logo { font-size: 28px; font-weight: bold; line-height: 1; text-decoration: none; }
+      main { width: min(100% - 32px, 440px); margin: 64px auto; border-top: 4px solid #b80000; padding-top: 24px; }
+      h1 { font-size: 30px; line-height: 1.25; margin: 0 0 28px; overflow-wrap: anywhere; }
+      label { display: block; margin-bottom: 8px; font-weight: bold; }
+      input { display: block; width: 100%; min-width: 0; margin-bottom: 24px; padding: 12px; border: 1px solid #555; border-radius: 0; background: white; font: inherit; }
+      button { width: 100%; padding: 12px 18px; border: 1px solid var(--ink); background: var(--ink); color: white; font: inherit; font-weight: bold; cursor: pointer; }
+      button:hover { background: #333; }
+      .secondary { background: transparent; color: var(--ink); margin-top: 16px; }
+      .secondary:hover { background: #e8e8e8; }
+      .retry { display: inline-block; font-weight: bold; }
+      footer { width: min(100% - 32px, 440px); margin: 0 auto 32px; color: #555; font-size: 14px; }
+      @media (max-width: 480px) { main { margin-top: 36px; } .masthead { padding: 18px 16px; } h1 { font-size: 26px; } }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="masthead">
+        <a class="logo" href="/" aria-label="DEMO Homepage">DEMO</a>
+        <a href="/">Home</a>
+      </div>
+    </header>
+    <main>{{CONTENT}}</main>
+    <footer>DEMO application.</footer>
+  </body>
+</html>
